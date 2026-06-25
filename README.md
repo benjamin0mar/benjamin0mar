@@ -4,8 +4,6 @@ Software Engineer focused on building **frontend applications with React 18 and 
 
 I work mainly on **web applications with structured frontend systems**, API integration, and reusable UI components.
 
----
-
 ## 🧠 Engineering Profile
 
 - Frontend development with React 18 and TypeScript
@@ -16,8 +14,6 @@ I work mainly on **web applications with structured frontend systems**, API inte
 - Working with typed API contracts to reduce frontend-backend inconsistencies
 - Experience with backend integration using Node.js, Laravel, and Supabase
 - Familiar with AI-assisted development workflows (Claude Code, agent-based tools)
-
----
 
 ## 🛠 Core Tech Stack
 
@@ -31,8 +27,6 @@ I work mainly on **web applications with structured frontend systems**, API inte
 - Component-based architecture
 - React performance optimization techniques
 
----
-
 ### Backend & APIs
 
 - Node.js
@@ -43,37 +37,27 @@ I work mainly on **web applications with structured frontend systems**, API inte
 - GraphQL APIs
 - Token-based authentication
 
----
-
 ### Cloud & Tools
 
 - AWS (basic)
 - Git / GitHub
 - CI/CD basics
 
----
-
 ### Mobile
 
 - Android (Kotlin)
 - React Native (basic)
-
----
 
 ### Design & UX
 
 - UI/UX principles
 - Building user flows and interfaces focused on usability
 
----
-
 ### AI-assisted development
 
 - Claude Code workflows
 - AI tools for code generation and refactoring
 - Agent-based development assistance
-
----
 
 ## 🧱 Approach to Engineering
 
@@ -83,14 +67,10 @@ I work mainly on **web applications with structured frontend systems**, API inte
 - Focus on readability and long-term maintainability
 - Optimize performance when it becomes a real bottleneck, not prematurely
 
----
-
 ## 📈 Experience Notes
 
 - Worked with React-based systems in production environments
 - Experience integrating frontend applications with APIs and authentication systems
-
----
 
 ## 📫 Contact
 
